@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandálias da Cacá | Queiroz Moreira LTDA — Caucaia - CE</title>
+  <meta name="description" content="Sandálias da Cacá (Queiroz Moreira LTDA | CNPJ: 54.123.990/0001-84). Sandálias femininas, rasteiras, salto bloco, papetes e linha festa em Caucaia - CE. Av. Dom Almeida Lustosa, 3098 — Parque Guadalajara (Jurema)." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: {
+              DEFAULT: '#FDF9F6',
+              soft: '#F7EFEA',
+              border: '#EFE4DC',
+            },
+            plum: {
+              DEFAULT: '#2E1F27',
+              light: '#442E3A',
+              deep: '#21151B',
+            },
+            terra: {
+              DEFAULT: '#C26A5A',
+              dark: '#A65445',
+              soft: 'rgba(194, 106, 90, 0.10)',
+            },
+            champagne: {
+              DEFAULT: '#D4A373',
+              light: '#E6C29D',
+              soft: 'rgba(212, 163, 115, 0.16)',
+            },
+            ink: {
+              muted: '#5C4A52',
+              subtle: '#816E77',
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 20px 45px -18px rgba(46, 31, 39, 0.10)',
+            terraGlow: '0 14px 28px -10px rgba(194, 106, 90, 0.35)',
+            plumGlow: '0 22px 48px -18px rgba(46, 31, 39, 0.38)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FDF9F6;
+      color: #2E1F27;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .hero-sun {
+      background-color: #FDF9F6;
+      background-image:
+        radial-gradient(circle at 86% 18%, rgba(194, 106, 90, 0.11) 0%, transparent 42%),
+        radial-gradient(circle at 12% 82%, rgba(212, 163, 115, 0.14) 0%, transparent 44%),
+        radial-gradient(circle at 50% 8%, rgba(255, 255, 255, 0.85) 0%, transparent 45%);
+    }
+
+    .card-caca {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-caca:hover {
+      transform: translateY(-4px);
+      border-color: rgba(194, 106, 90, 0.45);
+      box-shadow: 0 22px 42px -18px rgba(46, 31, 39, 0.14);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-terra selection:text-white">
+
+  <!-- ==================== 1. HEADER FIXO COM GLASSMORPHISM ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-sand/85 backdrop-blur-md border-b border-sand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+      <!-- Logotipo Exclusivo em SVG (Arco/Folha + Monograma SC) -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-plum flex items-center justify-center border border-champagne/50 shadow-sm group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-8 h-8" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <!-- Arco minimalista -->
+            <path d="M10 34V21C10 13.82 15.37 8 22 8C28.63 8 34 13.82 34 21V34" stroke="#D4A373" stroke-width="1.6" stroke-linecap="round"/>
+            <!-- Folha delicada no topo -->
+            <path d="M22 4.5C24.2 6.2 24.2 8.2 22 9.8C19.8 8.2 19.8 6.2 22 4.5Z" fill="#C26A5A"/>
+            <!-- Monograma SC -->
+            <text x="22" y="27.5" text-anchor="middle" fill="#FDF9F6" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="13.5" letter-spacing="0.5">SC</text>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-lg sm:text-xl font-bold tracking-tight text-plum leading-none">
+            Sandálias da <span class="text-terra">Cacá</span>
+          </span>
+          <span class="block text-[10px] tracking-[0.22em] text-ink-subtle uppercase mt-1 font-semibold">
+            Jurema • Caucaia - CE
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-ink-muted">
+        <a href="#inicio" class="hover:text-terra transition-colors">Início</a>
+        <a href="#sobre" class="hover:text-terra transition-colors">Sobre</a>
+        <a href="#catalogo" class="hover:text-terra transition-colors">Catálogo</a>
+        <a href="#localizacao" class="hover:text-terra transition-colors">Localização</a>
+        <a href="#contato" class="hover:text-terra transition-colors">Contato</a>
+      </nav>
+
+      <!-- CTA + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openOrderModal('Rasteira Tramada Sol')" class="bg-terra hover:bg-terra-dark text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition shadow-terraGlow cursor-pointer">
+          Pedir no WhatsApp
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-xl border border-sand-border bg-white text-plum hover:border-terra transition cursor-pointer">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-sand-border px-6 py-5 space-y-2 text-sm shadow-soft">
+      <a href="#inicio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-terra-soft hover:text-terra transition">Início</a>
+      <a href="#sobre" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-terra-soft hover:text-terra transition">Sobre</a>
+      <a href="#catalogo" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-terra-soft hover:text-terra transition">Catálogo</a>
+      <a href="#localizacao" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-terra-soft hover:text-terra transition">Localização</a>
+      <a href="#contato" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-terra-soft hover:text-terra transition">Contato</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="inicio" class="hero-sun pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-sand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Coluna Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-terra-soft border border-terra/25 text-terra-dark text-xs font-semibold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-terra"></span>
+            Jurema • Caucaia - CE • Desde 2024
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.6rem] font-bold leading-[1.12] text-plum">
+            Conforto, estilo e <span class="italic font-medium text-terra">leveza</span> para cada passo do seu dia.
+          </h1>
+
+          <p class="text-ink-muted text-base sm:text-lg max-w-2xl leading-relaxed">
+            Na <strong class="text-plum font-semibold">Sandálias da Cacá</strong> (<span class="font-medium">Queiroz Moreira LTDA</span>), celebramos a essência solar e elegante da mulher cearense com rasteiras, saltos bloco, papetes e modelos para ocasiões especiais.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="#catalogo" class="bg-plum hover:bg-plum-light text-white font-semibold px-7 py-4 rounded-full transition shadow-soft flex items-center gap-2.5">
+              <span>Explorar Catálogo</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="https://wa.me/5585996960331" target="_blank" rel="noopener noreferrer" class="js-wa-direct px-7 py-4 rounded-full border border-sand-border bg-white hover:border-terra text-plum font-semibold transition flex items-center gap-2.5 shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+              Consultar no WhatsApp
+            </a>
+          </div>
+
+          <!-- 3 Indicadores Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-sand-border max-w-xl">
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-plum">CNPJ Ativo</p>
+              <p class="text-xs text-ink-subtle mt-0.5">54.123.990/0001-84</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-terra">Caucaia - CE</p>
+              <p class="text-xs text-ink-subtle mt-0.5">Parque Guadalajara</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-plum">Matriz &amp; Filiais</p>
+              <p class="text-xs text-ink-subtle mt-0.5">Desde 29/02/2024</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão Lateral Institucional em Café Ameixa Profundo -->
+        <div class="lg:col-span-5">
+          <div class="bg-plum text-white rounded-3xl p-7 sm:p-9 shadow-plumGlow relative overflow-hidden">
+            <div class="absolute -top-16 -right-16 w-48 h-48 bg-terra/25 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-16 -left-16 w-44 h-44 bg-champagne/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col items-center text-center border border-white/10 rounded-2xl p-6 sm:p-7 bg-white/5">
+              <div class="w-20 h-20 rounded-3xl bg-plum-deep border border-champagne/50 flex items-center justify-center mb-4">
+                <svg class="w-14 h-14" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+                  <path d="M10 34V21C10 13.82 15.37 8 22 8C28.63 8 34 13.82 34 21V34" stroke="#D4A373" stroke-width="1.6" stroke-linecap="round"/>
+                  <path d="M22 4.5C24.2 6.2 24.2 8.2 22 9.8C19.8 8.2 19.8 6.2 22 4.5Z" fill="#C26A5A"/>
+                  <text x="22" y="27.5" text-anchor="middle" fill="#FDF9F6" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="13.5" letter-spacing="0.5">SC</text>
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.22em] text-champagne font-semibold">Matriz Oficial • Ativa</span>
+              <h2 class="font-display text-2xl font-bold text-white mt-1">
+                Queiroz Moreira LTDA
+              </h2>
+              <p class="text-xs text-stone-300 mt-1 font-mono">
+                CNPJ: 54.123.990/0001-84
+              </p>
+
+              <div class="w-full h-px bg-white/10 my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-stone-300">Horário</span>
+                  <span class="text-white font-semibold">Seg a Sáb, 09:00 às 19:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-stone-300">WhatsApp</span>
+                  <a href="https://wa.me/5585996960331" target="_blank" rel="noopener noreferrer" class="text-champagne-light hover:underline font-bold js-wa-direct">(85) 9696-0331</a>
+                </div>
+                <div class="pt-1">
+                  <span class="block text-stone-300 text-xs">Endereço</span>
+                  <span class="block text-white/95 font-medium text-xs leading-relaxed mt-0.5">
+                    Av. Dom Almeida Lustosa, 3098 — Parque Guadalajara (Jurema), Caucaia - CE
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative z-10 mt-4 flex items-center justify-between text-xs text-stone-300 px-1">
+              <span class="font-mono">CEP 61650-000</span>
+              <button onclick="openOrderModal('Rasteira Tramada Sol')" class="text-champagne-light hover:text-white font-semibold transition cursor-pointer">
+                Fazer Pedido &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SOBRE A MARCA & 4 PILARES ==================== -->
+  <section id="sobre" class="py-20 lg:py-24 border-b border-sand-border bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-terra">Sobre a Marca</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-plum leading-tight">
+            Elegância solar e atendimento próximo na Jurema.
+          </h2>
+          <p class="text-ink-muted leading-relaxed">
+            Inaugurada em <strong class="text-plum font-semibold">29 de fevereiro de 2024</strong>, a <strong class="text-plum font-semibold">Sandálias da Cacá (Queiroz Moreira LTDA)</strong> atua no varejo de calçados na <strong class="text-plum font-semibold">Avenida Dom Almeida Lustosa, 3098 — Parque Guadalajara (Jurema), Caucaia - CE</strong>.
+          </p>
+          <p class="text-ink-muted leading-relaxed">
+            Com curadoria pensada para o clima leve do Ceará, reunimos modelos versáteis que acompanham da rotina diária aos momentos mais especiais — sempre com conforto, acabamento impecável e preço justo.
+          </p>
+        </div>
+
+        <!-- 4 Pilares -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <div class="bg-sand border border-sand-border rounded-3xl p-6 card-caca">
+            <div class="w-11 h-11 rounded-2xl bg-terra-soft border border-terra/20 text-terra flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M7.05 16.95l-1.414 1.414m12.728 0l-1.414-1.414M7.05 7.05L5.636 5.636M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-plum mb-2">Rasteiras &amp; Dia a Dia</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Modelos leves, fresquinhos e fáceis de combinar para acompanhar sua rotina com praticidade e charme.
+            </p>
+          </div>
+
+          <div class="bg-sand border border-sand-border rounded-3xl p-6 card-caca">
+            <div class="w-11 h-11 rounded-2xl bg-champagne-soft border border-champagne/30 text-plum flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.6 5.3L20.5 9l-4.2 4.1 1 5.9L12 16.2 6.7 19l1-5.9L3.5 9l5.9-.7L12 3z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-plum mb-2">Saltos &amp; Ocasiões</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Salto bloco e linha festa que unem estabilidade, feminilidade e destaque na medida certa.
+            </p>
+          </div>
+
+          <div class="bg-sand border border-sand-border rounded-3xl p-6 card-caca">
+            <div class="w-11 h-11 rounded-2xl bg-terra-soft border border-terra/20 text-terra flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-plum mb-2">Conforto &amp; Qualidade</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Palmilhas acolchoadas, tiras macias e materiais selecionados para garantir durabilidade e bem-estar.
+            </p>
+          </div>
+
+          <div class="bg-sand border border-sand-border rounded-3xl p-6 card-caca">
+            <div class="w-11 h-11 rounded-2xl bg-champagne-soft border border-champagne/30 text-plum flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.35-7-10a4 4 0 017-2.65A4 4 0 0119 11c0 5.65-7 10-7 10z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-plum mb-2">Atendimento Próximo</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Atendimento ágil e acolhedor na loja da Jurema e direto pelo WhatsApp para tirar dúvidas e reservar seu par.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CATÁLOGO FILTRÁVEL EM TEMPO REAL ==================== -->
+  <section id="catalogo" class="py-20 lg:py-24 border-b border-sand-border bg-sand-soft/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.26em] text-terra">Coleção &amp; Vitrine</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-plum mt-2">
+          Nossos modelos em destaque
+        </h2>
+        <p class="text-ink-muted text-sm sm:text-base mt-3">
+          Filtre por categoria em tempo real e clique em <strong class="text-terra">Consultar no WhatsApp</strong> para escolher cor e numeração.
+        </p>
+
+        <!-- Botões de Filtro -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-full bg-white border border-sand-border shadow-sm">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-plum text-white transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="rasteiras" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-ink-muted hover:text-terra transition cursor-pointer">
+            Rasteiras
+          </button>
+          <button data-filter="salto" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-ink-muted hover:text-terra transition cursor-pointer">
+            Salto Bloco
+          </button>
+          <button data-filter="flats" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-ink-muted hover:text-terra transition cursor-pointer">
+            Flats &amp; Papetes
+          </button>
+          <button data-filter="festa" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-ink-muted hover:text-terra transition cursor-pointer">
+            Linha Festa
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de 8 Cards -->
+      <div id="catalogGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <article data-category="rasteiras" class="catalog-card reveal bg-white border border-champagne/60 rounded-3xl p-6 flex flex-col justify-between card-caca relative shadow-sm">
+          <span class="absolute -top-3 right-4 bg-terra text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            Destaque
+          </span>
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-terra font-semibold">Rasteiras</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Rasteira Tramada Sol</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Tiras delicadas em trama artesanal, palmilha acolchoada e solado leve para dias ensolarados.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Rasteira Tramada Sol')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="rasteiras" class="catalog-card reveal bg-white border border-sand-border rounded-3xl p-6 flex flex-col justify-between card-caca shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-terra font-semibold">Rasteiras</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Rasteira Minimalista Amarração</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Visual elegante e versátil com tiras finas que envolvem o tornozelo com suavidade.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Rasteira Minimalista Amarração')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="salto" class="catalog-card reveal bg-white border border-sand-border rounded-3xl p-6 flex flex-col justify-between card-caca shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-terra font-semibold">Salto Bloco</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Sandália Bloco Médio</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Estabilidade e elegância para o trabalho ou passeio. Fivela ajustável e calce confortável.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Sandália Bloco Médio')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="salto" class="catalog-card reveal bg-white border border-sand-border rounded-3xl p-6 flex flex-col justify-between card-caca shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-terra font-semibold">Salto Bloco</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Tamanco Bloco Chic</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Design moderno com bico quadrado e tira larga macia que valoriza qualquer produção.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Tamanco Bloco Chic')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="flats" class="catalog-card reveal bg-white border border-sand-border rounded-3xl p-6 flex flex-col justify-between card-caca shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-champagne font-bold">Flats &amp; Papetes</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Papete Fivela Dourada</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Palmilha anatômica ultramacia combinada com detalhes dourados que trazem sofisticação ao look casual.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Papete Fivela Dourada')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="flats" class="catalog-card reveal bg-white border border-sand-border rounded-3xl p-6 flex flex-col justify-between card-caca shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-champagne font-bold">Flats &amp; Papetes</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Flat Birkin Conforto</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Praticidade máxima para o dia a dia com solado flexível, ajuste fácil e cores neutras atemporais.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Flat Birkin Conforto')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article data-category="festa" class="catalog-card reveal bg-white border border-sand-border rounded-3xl p-6 flex flex-col justify-between card-caca shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-terra font-semibold">Linha Festa</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Sandália Brilho Strass</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Tiras iluminadas com strass delicado, ideal para casamentos, formaturas e celebrações à noite.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Sandália Brilho Strass')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article data-category="festa" class="catalog-card reveal bg-white border border-sand-border rounded-3xl p-6 flex flex-col justify-between card-caca shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-terra font-semibold">Linha Festa</span>
+            <h3 class="font-display text-xl font-bold text-plum mt-2">Sandália Metalizada Champagne</h3>
+            <p class="text-sm text-ink-muted mt-2 leading-relaxed">
+              Acabamento metalizado suave que combina com vestidos leves e produções marcantes sem perder o conforto.
+            </p>
+            <p class="text-xs font-semibold text-plum mt-3 bg-sand rounded-lg px-2.5 py-1.5 inline-block border border-sand-border">Numeração: 34 ao 40</p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-sand-border">
+            <button onclick="openOrderModal('Sandália Metalizada Champagne')" class="w-full py-2.5 rounded-full bg-terra-soft hover:bg-terra text-terra-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Consultar no WhatsApp &rarr;
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="text-center text-xs text-ink-subtle mt-8">
+        * Consulte cores e disponibilidade de numeração em tempo real pelo WhatsApp oficial.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 5. LOCALIZAÇÃO & FORMULÁRIO RÁPIDO ==================== -->
+  <section id="localizacao" class="py-20 lg:py-24 bg-white border-b border-sand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Informações de Localização & Contato -->
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-terra">Localização &amp; Atendimento</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-plum leading-tight">
+            Visite nossa loja na Jurema
+          </h2>
+          <p class="text-ink-muted text-sm sm:text-base leading-relaxed">
+            Atendimento presencial de segunda a sábado e atendimento ágil pelo WhatsApp único da loja.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <!-- Endereço -->
+            <div class="p-5 rounded-2xl bg-sand border border-sand-border">
+              <p class="text-xs uppercase tracking-wider text-terra font-semibold">Endereço Completo</p>
+              <p class="font-display text-lg font-bold text-plum mt-1">Av. Dom Almeida Lustosa, 3098</p>
+              <p class="text-sm text-ink-muted mt-0.5">Parque Guadalajara (Jurema) • Caucaia - CE</p>
+              <p class="text-xs text-ink-subtle mt-0.5">CEP 61650-000</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Dom+Almeida+Lustosa,+3098,+Parque+Guadalajara,+Jurema,+Caucaia+-+CE,+61650-000" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 text-xs font-bold text-terra hover:text-plum transition">
+                <span>Traçar Rota no Google Maps</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- WhatsApp único -->
+            <div class="p-5 rounded-2xl bg-sand border border-sand-border">
+              <p class="text-xs uppercase tracking-wider text-terra font-semibold">Telefone / WhatsApp Único</p>
+              <p class="font-display text-2xl font-bold text-plum mt-1">(85) 9696-0331</p>
+              <a href="https://wa.me/5585996960331" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-2 text-xs font-bold text-emerald-700 hover:underline js-wa-direct">
+                <span>Iniciar Conversa no WhatsApp &rarr;</span>
+              </a>
+            </div>
+
+            <!-- Horário & E-mail -->
+            <div class="p-5 rounded-2xl bg-sand border border-sand-border">
+              <p class="text-xs uppercase tracking-wider text-terra font-semibold">Horário &amp; E-mail</p>
+              <p class="text-sm text-ink-muted mt-1.5">
+                <strong class="text-plum">Seg a Sáb:</strong> 09:00 às 19:00
+              </p>
+              <a href="mailto:frotascontabil@gmail.com" class="font-semibold text-terra mt-2 block hover:underline text-sm break-all">
+                frotascontabil@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário Rápido de Solicitação (Âncora #contato) -->
+        <div id="contato" class="lg:col-span-7 reveal scroll-mt-24">
+          <div class="bg-sand border border-sand-border rounded-3xl p-6 sm:p-9 shadow-soft">
+            <h3 class="font-display text-2xl font-bold text-plum">Solicitação Rápida</h3>
+            <p class="text-sm text-ink-muted mt-1 mb-6">
+              Preencha os dados para gerar seu protocolo exclusivo (<span class="font-mono font-semibold text-terra">SC-XXXX</span>) e enviar direto para o WhatsApp.
+            </p>
+
+            <form id="quickOrderForm" class="space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickName" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1.5">Seu Nome *</label>
+                  <input type="text" id="quickName" required placeholder="Como podemos te chamar?" class="w-full px-4 py-3 rounded-xl bg-white border border-sand-border text-plum text-sm focus:outline-none focus:border-terra" />
+                </div>
+                <div>
+                  <label for="quickColor" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1.5">Cor Desejada *</label>
+                  <input type="text" id="quickColor" required placeholder="Ex: Caramelo, Nude, Dourado, Preto" class="w-full px-4 py-3 rounded-xl bg-white border border-sand-border text-plum text-sm focus:outline-none focus:border-terra" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickProduct" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1.5">Modelo *</label>
+                  <select id="quickProduct" class="w-full px-4 py-3 rounded-xl bg-white border border-sand-border text-plum text-sm focus:outline-none focus:border-terra">
+                    <option value="Rasteira Tramada Sol">Rasteira Tramada Sol</option>
+                    <option value="Rasteira Minimalista Amarração">Rasteira Minimalista Amarração</option>
+                    <option value="Sandália Bloco Médio">Sandália Bloco Médio</option>
+                    <option value="Tamanco Bloco Chic">Tamanco Bloco Chic</option>
+                    <option value="Papete Fivela Dourada">Papete Fivela Dourada</option>
+                    <option value="Flat Birkin Conforto">Flat Birkin Conforto</option>
+                    <option value="Sandália Brilho Strass">Sandália Brilho Strass</option>
+                    <option value="Sandália Metalizada Champagne">Sandália Metalizada Champagne</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="quickSize" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1.5">Numeração (34 a 40) *</label>
+                  <select id="quickSize" class="w-full px-4 py-3 rounded-xl bg-white border border-sand-border text-plum text-sm focus:outline-none focus:border-terra js-size-select"></select>
+                </div>
+              </div>
+
+              <div>
+                <label for="quickNotes" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1.5">Observações</label>
+                <textarea id="quickNotes" rows="2" placeholder="Retirada na loja, presente ou dúvida sobre o calce..." class="w-full px-4 py-3 rounded-xl bg-white border border-sand-border text-plum text-sm focus:outline-none focus:border-terra"></textarea>
+              </div>
+
+              <div id="quickError" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+              <button type="submit" class="w-full bg-terra hover:bg-terra-dark text-white font-semibold py-3.5 rounded-full transition shadow-terraGlow cursor-pointer">
+                Gerar Protocolo SC-XXXX
+              </button>
+            </form>
+
+            <!-- Resultado do Protocolo -->
+            <div id="quickResultBox" class="hidden mt-6 p-5 rounded-2xl bg-white border border-terra/30 space-y-3 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-display text-lg font-bold text-plum">Pedido Registrado!</span>
+                <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-plum text-champagne-light font-mono text-xs font-bold"></span>
+              </div>
+
+              <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-ink-muted bg-sand p-4 rounded-xl border border-sand-border leading-relaxed"></pre>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="copySummary('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-full border border-sand-border bg-sand hover:border-terra text-plum text-xs font-semibold transition cursor-pointer">
+                    Copiar Pedido
+                  </button>
+                  <button type="button" onclick="sendSummaryToWhatsApp('quickFormattedSummary')" class="px-4 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition cursor-pointer">
+                    Enviar pelo WhatsApp
+                  </button>
+                </div>
+                <span id="quickCopyFeedback" class="text-xs text-emerald-700 font-semibold hidden">Copiado!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. RODAPÉ CORPORATIVO ==================== -->
+  <footer class="bg-plum text-stone-300 py-12 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/10">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-plum-deep border border-champagne/50 flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <path d="M10 34V21C10 13.82 15.37 8 22 8C28.63 8 34 13.82 34 21V34" stroke="#D4A373" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M22 4.5C24.2 6.2 24.2 8.2 22 9.8C19.8 8.2 19.8 6.2 22 4.5Z" fill="#C26A5A"/>
+              <text x="22" y="27.5" text-anchor="middle" fill="#FDF9F6" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="13.5">SC</text>
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-lg font-bold text-white tracking-tight">Sandálias da Cacá</span>
+            <p class="text-stone-300 mt-0.5">Conforto, estilo e leveza na Jurema, Caucaia - CE.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-6 font-medium text-white">
+          <a href="#inicio" class="hover:text-champagne-light transition">Início</a>
+          <a href="#sobre" class="hover:text-champagne-light transition">Sobre</a>
+          <a href="#catalogo" class="hover:text-champagne-light transition">Catálogo</a>
+          <a href="#localizacao" class="hover:text-champagne-light transition">Localização</a>
+          <a href="#contato" class="hover:text-champagne-light transition">Contato</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-white font-semibold">
+            Queiroz Moreira LTDA (Sandálias da Cacá) — CNPJ: 54.123.990/0001-84 (Matriz)
+          </p>
+          <p class="text-stone-300 mt-0.5">
+            Av. Dom Almeida Lustosa, 3098 — Parque Guadalajara (Jurema), Caucaia - CE, CEP 61650-000
+          </p>
+          <p class="text-stone-300 mt-0.5">
+            WhatsApp: (85) 9696-0331 • E-mail: frotascontabil@gmail.com
+          </p>
+        </div>
+        <p class="sm:text-right text-stone-300">
+          &copy; <span id="currentYear"></span> Sandálias da Cacá. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 6. MODAL INTERATIVO DE CONSULTA / PEDIDO ==================== -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-plum/65 backdrop-blur-sm p-4">
+    <div class="bg-white border border-sand-border rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl max-h-[92vh] overflow-y-auto">
+      <button onclick="closeOrderModal()" aria-label="Fechar modal" class="absolute top-4 right-4 text-ink-subtle hover:text-plum p-1.5 rounded-xl hover:bg-sand transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.24em] text-terra font-semibold">Consulta / Pedido</span>
+      <h3 class="font-display text-2xl font-bold text-plum mt-1">Sandálias da Cacá</h3>
+      <p class="text-xs text-ink-subtle mt-1 mb-5">Gere seu protocolo exclusivo SC-XXXX e envie pelo WhatsApp.</p>
+
+      <form id="modalOrderForm" class="space-y-3.5" novalidate>
+        <div>
+          <label for="modalProduct" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1">Modelo *</label>
+          <select id="modalProduct" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sand-border text-plum text-sm focus:outline-none focus:border-terra">
+            <option value="Rasteira Tramada Sol">Rasteira Tramada Sol</option>
+            <option value="Rasteira Minimalista Amarração">Rasteira Minimalista Amarração</option>
+            <option value="Sandália Bloco Médio">Sandália Bloco Médio</option>
+            <option value="Tamanco Bloco Chic">Tamanco Bloco Chic</option>
+            <option value="Papete Fivela Dourada">Papete Fivela Dourada</option>
+            <option value="Flat Birkin Conforto">Flat Birkin Conforto</option>
+            <option value="Sandália Brilho Strass">Sandália Brilho Strass</option>
+            <option value="Sandália Metalizada Champagne">Sandália Metalizada Champagne</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="modalSize" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1">Numeração *</label>
+            <select id="modalSize" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sand-border text-plum text-sm focus:outline-none focus:border-terra js-size-select"></select>
+          </div>
+          <div>
+            <label for="modalColor" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1">Cor Desejada *</label>
+            <input type="text" id="modalColor" required placeholder="Ex: Caramelo" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sand-border text-plum text-sm focus:outline-none focus:border-terra" />
+          </div>
+        </div>
+
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1">Seu Nome *</label>
+          <input type="text" id="modalName" required placeholder="Como podemos te chamar?" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sand-border text-plum text-sm focus:outline-none focus:border-terra" />
+        </div>
+
+        <div>
+          <label for="modalNotes" class="block text-xs uppercase tracking-wider text-ink-subtle font-semibold mb-1">Observações</label>
+          <input type="text" id="modalNotes" placeholder="Retirada na loja, presente ou dúvida..." class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sand-border text-plum text-sm focus:outline-none focus:border-terra" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+        <button type="submit" class="w-full bg-terra hover:bg-terra-dark text-white font-semibold py-3 rounded-full transition shadow-terraGlow cursor-pointer">
+          Gerar Protocolo SC-XXXX
+        </button>
+      </form>
+
+      <!-- Resultado no Modal -->
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-2xl bg-sand border border-terra/30 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-display text-base font-bold text-plum">Protocolo Gerado!</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-plum text-champagne-light font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-ink-muted bg-white p-3 rounded-xl border border-sand-border leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copySummary('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-full border border-sand-border bg-white hover:border-terra text-plum text-xs font-semibold transition cursor-pointer">
+              Copiar Pedido
+            </button>
+            <button type="button" onclick="sendSummaryToWhatsApp('modalFormattedSummary')" class="px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition cursor-pointer">
+              Enviar pelo WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-emerald-700 font-semibold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    // Constante oficial do WhatsApp único da Sandálias da Cacá
+    const WHATSAPP_NUMBER = '5585996960331';
+
+    // Atualiza links diretos de WhatsApp
+    document.querySelectorAll('.js-wa-direct').forEach(el => {
+      el.setAttribute('href', `https://wa.me/${WHATSAPP_NUMBER}`);
+    });
+
+    // Ano dinâmico no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Popula dinamicamente as numerações femininas (34 a 40)
+    document.querySelectorAll('.js-size-select').forEach(select => {
+      for (let size = 34; size <= 40; size++) {
+        const option = document.createElement('option');
+        option.value = String(size);
+        option.textContent = `Nº ${size}`;
+        if (size === 37) option.selected = true;
+        select.appendChild(option);
+      }
+    });
+
+    // Menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro em tempo real do catálogo
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const catalogCards = document.querySelectorAll('.catalog-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-plum', 'text-white', 'font-semibold');
+          b.classList.add('text-ink-muted', 'font-medium');
+        });
+        btn.classList.add('bg-plum', 'text-white', 'font-semibold');
+        btn.classList.remove('text-ink-muted', 'font-medium');
+
+        const filter = btn.getAttribute('data-filter');
+        catalogCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do Modal
+    const orderModal = document.getElementById('orderModal');
+    const modalProductSelect = document.getElementById('modalProduct');
+
+    function openOrderModal(productName) {
+      if (productName && modalProductSelect) {
+        modalProductSelect.value = productName;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOrderModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    orderModal.addEventListener('click', (e) => {
+      if (e.target === orderModal) closeOrderModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !orderModal.classList.contains('hidden')) {
+        closeOrderModal();
+      }
+    });
+
+    // Gerador de protocolo exclusivo SC-XXXX
+    function buildProtocol(name, product, size, color, notes) {
+      const protocol = 'SC-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `SANDÁLIAS DA CACÁ — PEDIDO / CONSULTA\n` +
+        `Queiroz Moreira LTDA | CNPJ: 54.123.990/0001-84\n` +
+        `Protocolo: ${protocol}\n` +
+        `Cliente: ${name}\n` +
+        `Modelo: ${product}\n` +
+        `Numeração: Nº ${size}\n` +
+        `Cor Desejada: ${color}\n` +
+        `Observações: ${notes || 'Sem observações adicionais.'}\n` +
+        `Loja: Av. Dom Almeida Lustosa, 3098 — Parque Guadalajara (Jurema), Caucaia - CE`;
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário rápido
+    document.getElementById('quickOrderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const color = document.getElementById('quickColor').value.trim();
+      const product = document.getElementById('quickProduct').value;
+      const size = document.getElementById('quickSize').value;
+      const notes = document.getElementById('quickNotes').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2 || !color) {
+        errorBox.textContent = 'Por favor, informe seu Nome e a Cor Desejada para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, product, size, color, notes);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do modal
+    document.getElementById('modalOrderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const color = document.getElementById('modalColor').value.trim();
+      const product = modalProductSelect.value;
+      const size = document.getElementById('modalSize').value;
+      const notes = document.getElementById('modalNotes').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !color) {
+        errorBox.textContent = 'Por favor, informe seu Nome e a Cor Desejada para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, product, size, color, notes);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar pedido em 1 clique
+    function copySummary(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.textContent = 'Copiado!';
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar pedido formatado direto para o WhatsApp
+    function sendSummaryToWhatsApp(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Sandálias da Cacá! Gostaria de consultar o pedido abaixo:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Animação suave ao rolar a página
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
